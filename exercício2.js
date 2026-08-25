@@ -1,4 +1,4 @@
-class produto {
+class Produto {
     constructor(nome, preco, descricao) {
         this.nome = nome;
         this.preco = preco;
@@ -10,8 +10,8 @@ class produto {
     }
 }
 
-var produto1 = new produto("Celular", 1500, "Celular Android");
-var produto2 = new produto("Fone de Ouvido", 200, "Fone Bluetooth");
+var produto1 = new Produto("Celular", 1500, "Celular Android");
+var produto2 = new Produto("Fone de Ouvido", 200, "Fone Bluetooth");
 
 produto1.apresentar();
 produto2.apresentar();
